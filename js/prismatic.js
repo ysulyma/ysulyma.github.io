@@ -34,6 +34,7 @@
     k: "k-theory",
     log: "logarithmic",
     prism: "prismatic",
+    zeta: "zeta functions",
 
     start: "good place to start",
     major: "new idea",
@@ -157,6 +158,11 @@
       alt: "Cartier modules / TR",
       color: "orangered",
       icon: "/assets/TR.svg",
+    },
+    zeta: {
+      alt: "Zeta functions",
+      color: "blue",
+      icon: "/assets/zeta.svg",
     },
   };
 
