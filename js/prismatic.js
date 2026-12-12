@@ -161,7 +161,7 @@
     },
     zeta: {
       alt: "Zeta functions",
-      color: "blue",
+      color: "blueviolet",
       icon: "/assets/zeta.svg",
     },
   };
